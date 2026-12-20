@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Sonos Radio</string>
+    <string name="device_label">Sonos S1 Gerät</string>
+    <string name="scan_button">Netzwerk scannen</string>
+    <string name="station_name_hint">Sendername</string>
+    <string name="stream_url_hint">Radio-Stream URL (http/https)</string>
+    <string name="add_station_button">Sender speichern</string>
+    <string name="station_label">Internetradio</string>
+    <string name="play_radio_button">Radio starten</string>
+    <string name="play_button">Play</string>
+    <string name="pause_button">Pause</string>
+    <string name="stop_button">Stopp</string>
+    <string name="volume_down_button">−</string>
+    <string name="volume_up_button">+</string>
+    <string name="mute_button">Stumm</string>
+</resources>
